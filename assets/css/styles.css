@@ -7,17 +7,17 @@
   --bold-font: 700;
   --bolder-font: 900;
 
-  --bg-color: #003B73;             /* Ocean blue */
-  --primary-color: #00B4D8;        /* Bright teal */
+  --bg-color: #0B1F3A;             /* Dark navy (matches LinkedIn banner) */
+  --primary-color: #14B8A6;        /* Teal */
   --secondary-color: #90E0EF;      /* Light aqua */
   --accent-color: #CAF0F8;         /* Very light blue */
 
   --text-color: #ffffff;           /* White for contrast */
   --heading-color: #F1F1F1;        /* Slightly softened white */
-  --link-color: #00B4D8;
-  --link-hover-color: #90E0EF;
+  --link-color: #2DD4BF;
+  --link-hover-color: #99F6E4;
 
-  --primary-shadow: rgba(0, 180, 216, 0.3);
+  --primary-shadow: rgba(20, 184, 166, 0.25);
   --secondary-shadow: rgba(144, 224, 239, 0.3);
 
   --bottom-margin: 0.5rem;
@@ -89,10 +89,29 @@ nav ul li {
   font-weight: var(--bold-font);
 }
 
-.logo img {
-  height: 120px;
-  width: auto;
-  display: block;
+.logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.logo:hover {
+  border-bottom: none !important;
+}
+
+.logo-name {
+  font-size: 1.5rem;
+  font-weight: var(--bolder-font);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--heading-color);
+}
+
+.logo-role {
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--link-color);
 }
 
 .burger-menu {
@@ -147,7 +166,7 @@ nav ul li {
 
 .hero img {
   max-width: 100%;
-  height: 400px;
+  height: 300px;
   margin-bottom: 1rem;
   border-radius: 10px;
   transition: transform 0.3s ease;
@@ -183,16 +202,14 @@ nav ul li {
 }
 
 .projects-container {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
 }
 
 .project-card {
-  max-width: 350px;
   width: 100%;
-  margin: 1rem;
+  margin: 0;
 }
 
 .project-pic {
@@ -335,4 +352,447 @@ footer {
   .submit-btn {
     font-size: 0.875rem;
   }
+}
+
+/* ---------- PM portfolio refresh ---------- */
+.hero-eyebrow,
+.section-eyebrow {
+  color: var(--link-color);
+  font-weight: var(--bold-font);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.hero-title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.15;
+  margin: 0.5rem 0;
+  color: var(--heading-color);
+}
+
+.hero-tagline {
+  font-size: 1.2rem;
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+}
+
+.hero-summary,
+.section-intro {
+  max-width: 42rem;
+  margin: 0 auto 1.5rem;
+  line-height: 1.8;
+}
+
+.bio {
+  padding: 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border-radius: 6px;
+  font-weight: var(--bold-font);
+  border: 2px solid var(--link-color);
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.btn-primary {
+  background-color: var(--link-color);
+  color: var(--bg-color);
+}
+
+.btn-primary:hover {
+  background-color: var(--link-hover-color);
+  border-color: var(--link-hover-color);
+  color: var(--bg-color);
+}
+
+.btn-outline {
+  color: var(--text-color);
+}
+
+.btn-outline:hover {
+  background-color: var(--link-color);
+  color: var(--bg-color);
+}
+
+.case-study {
+  max-width: 68.75rem;
+  margin: auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.case-study h2 {
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  margin: 0.5rem auto 2rem;
+  max-width: 44rem;
+  line-height: 1.3;
+}
+
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  text-align: left;
+}
+
+.case-card,
+.case-also {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-top: 3px solid var(--link-color);
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 3px 10px var(--primary-shadow);
+}
+
+.case-card h3,
+.case-also h3 {
+  color: var(--link-color);
+  margin-bottom: 0.5rem;
+}
+
+.case-card ul {
+  list-style: disc;
+  padding-left: 1.2rem;
+}
+
+.case-card li {
+  margin-bottom: 0.4rem;
+}
+
+.case-also {
+  margin-top: 1.25rem;
+  text-align: left;
+}
+
+.skill-header {
+  margin-bottom: 1.5rem;
+}
+
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.skill-group {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 3px 10px var(--primary-shadow);
+}
+
+.skill-group h3,
+.skill-subheader,
+.earlier-title {
+  color: var(--heading-color);
+  margin-bottom: 1rem;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.skill-tags li {
+  border: 1px solid var(--link-color);
+  border-radius: 999px;
+  padding: 0.25rem 0.85rem;
+  font-size: 0.9rem;
+}
+
+.tech-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.tech-icons .icon-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  width: 6.5rem;
+  font-size: 0.85rem;
+}
+
+.tech-icons .icon {
+  width: 3rem;
+  height: 3rem;
+}
+
+.project-tech {
+  color: var(--secondary-color);
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.project-links {
+  display: flex;
+  gap: 1.25rem;
+  justify-content: center;
+  margin-top: 0.75rem;
+  font-weight: var(--bold-font);
+}
+
+.earlier-title {
+  margin-top: 2.5rem;
+}
+
+.earlier-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+}
+
+.earlier-projects li {
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 0.9rem;
+  font-size: 0.9rem;
+}
+
+.earlier-projects a {
+  font-weight: var(--bold-font);
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background-color: rgba(11, 31, 58, 0.85);
+  color: var(--text-color);
+  padding: 0.55rem;
+}
+
+.social-link:hover {
+  color: var(--link-color);
+}
+
+.social-link svg,
+.scroll-up svg {
+  width: 100%;
+  height: 100%;
+}
+
+.scroll-up {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 2px solid var(--link-color);
+  border-radius: 50%;
+  background-color: rgba(11, 31, 58, 0.85);
+  color: var(--text-color);
+  padding: 0.45rem;
+}
+
+@media screen and (max-width: 720px) {
+  .logo-name {
+    font-size: 1.1rem;
+  }
+
+  .logo-role {
+    font-size: 0.65rem;
+  }
+
+  nav ul {
+    top: 72px;
+    padding: 1rem 0;
+    gap: 1rem;
+  }
+
+  .case-study {
+    padding: 1rem;
+  }
+
+  .socials {
+    display: none;
+  }
+}
+
+.case-meta {
+  color: var(--secondary-color);
+  font-size: 0.85rem;
+  margin-bottom: 0.6rem;
+}
+
+.case-card ul.case-tags,
+.case-tags {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.9rem;
+}
+
+.case-tags li {
+  border: 1px solid var(--link-color);
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+  font-size: 0.8rem;
+  margin-bottom: 0;
+}
+
+.case-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+}
+
+.tools-group {
+  margin-bottom: 2rem;
+}
+
+.hero-availability {
+  display: inline-block;
+  margin: 0 auto 1.5rem;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  background-color: rgba(45, 212, 191, 0.12);
+  color: var(--accent-color);
+  font-size: 0.95rem;
+}
+
+.more-about h3 {
+  color: var(--link-color);
+  margin: 1.5rem 0 0.6rem;
+  font-size: 1.1rem;
+}
+
+.education-list li {
+  padding: 0.35rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.education-list li:last-child {
+  border-bottom: none;
+}
+
+.certs {
+  max-width: 68.75rem;
+  margin: auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.certs h2 {
+  margin-bottom: 1.5rem;
+}
+
+.badge-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.badge-card {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 1.5rem;
+  width: 15rem;
+  box-shadow: 0 3px 10px var(--primary-shadow);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.badge-img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.badge-fallback {
+  border-radius: 50%;
+  border: 3px solid var(--link-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--bolder-font);
+  font-size: 1.6rem;
+  color: var(--link-color);
+}
+
+.badge-card h3 {
+  font-size: 1.05rem;
+  color: var(--heading-color);
+}
+
+.badge-card .case-meta {
+  margin: 0;
+}
+
+.cert-tags {
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+nav ul a {
+  font-size: 1.15rem;
+}
+
+.logo-name,
+.logo-role {
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 1100px) and (min-width: 721px) {
+  nav {
+    padding: 1.25rem 1.5rem;
+  }
+
+  nav ul {
+    gap: 1.1rem;
+  }
+
+  nav ul a {
+    font-size: 1rem;
+  }
+}
+
+.cred-id {
+  font-size: 0.8rem;
+  color: var(--accent-color);
+  opacity: 0.8;
+}
+
+.verify-link {
+  font-weight: var(--bold-font);
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+.scrum-profile {
+  display: inline-block;
+  margin-top: 1.25rem;
+}
+
+.badge-card {
+  width: 18rem;
+}
+
+.cert-tags a {
+  color: var(--text-color);
+}
+
+.cert-tags a:hover {
+  color: var(--link-color);
 }

@@ -3,6 +3,10 @@ const burger = document.querySelector("#burger-menu");
 const ul = document.querySelector("nav ul");
 const nav = document.querySelector("nav");
 
+// Keep the footer year current
+const yearEl = document.querySelector("#year");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
+
 // Scroll to top selection
 const scrollUp = document.querySelector("#scroll-up");
 
