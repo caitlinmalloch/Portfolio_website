@@ -4,6 +4,16 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Caitlin Malloch, Technical Project Manager. Data platforms, system modernization and Agile delivery. CSM and CSPO certified, based on Vancouver Island and open to remote roles."
+    />
+    <meta property="og:title" content="Caitlin Malloch | Technical Project Manager" />
+    <meta
+      property="og:description"
+      content="Data platforms, system modernization and Agile delivery."
+    />
+    <meta property="og:url" content="https://caitlinmalloch.netlify.app/" />
 
     <!--CSS Styles -->
     <link rel="stylesheet" href="assets/css/styles.css" />
@@ -14,7 +24,7 @@
 
     <!-- Animate CSS CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
-    <title>Caitlin Malloch | Developer Portfolio</title>
+    <title>Caitlin Malloch | Technical Project Manager</title>
   </head>
 
   <body>
@@ -23,46 +33,57 @@
 
     <!-- Navbar -->
     <nav>
-      <a href="#about" class="logo">
-        <img src="assets/images/Caitlin Malloch.png" alt="Caitlin Malloch logo" />
-      </a>      
+      <a href="#about" class="logo" aria-label="Caitlin Malloch, back to top">
+        <span class="logo-name">Caitlin Malloch</span>
+        <span class="logo-role">Technical Project Manager</span>
+      </a>
       <ul class="navigation">
         <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#highlights" class="nav-link">Highlights</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
-      <button class="burger-menu" id="burger-menu">
+      <button class="burger-menu" id="burger-menu" aria-label="Open menu">
         <ion-icon class="bars" name="menu-outline"></ion-icon>
       </button>
     </nav>
-
-    <!-- Showcase Section
-    <div class="showcase-content">
-      <div class="showcase-text">
-        <div class="text-1">Hello, my name is</div>
-        <div class="text-2">Caitlin Malloch</div>
-        <div class="text-3">And I'm a <span class="typing-1"></span></div>
-        <a href="#" class="btn-md">Hire Me</a>
-      </div>
-    </div> -->
 
     <!-- Hero Section -->
     <section class="hero" id="about">
       <img
         src="./assets/images/profilepic.png"
-        alt="caitlin-malloch"
-        loading="lazy"
+        alt="Portrait of Caitlin Malloch"
         class="hero-img"
       />
       <div class="bio animate__animated animate__fadeInUp">
-        <h2 class="bio-title">About Me</h2>
-        <p class="bio-text">👋 Hi, I’m Cait</p>
-        <p class="bio-text">🌿 Sr. Project Management Analyst- BC Data Service | Aspiring Data Product Owner</p>
-        <p class="bio-text">📊 Passionate about data, UX, and ethical AI</p>
-        <p class="bio-text">🎓 Certified Scrum Product Owner (CSPO) | Certified Scrum Master (CSM)</p>
-        <p class="bio-text">📍 Based on Vancouver Island | Tech + Data in the Public Sector</p>
+        <p class="hero-eyebrow">Caitlin Malloch, CSPO, CSM</p>
+        <h1 class="hero-title">Technical Project Manager</h1>
+        <p class="hero-tagline">
+          Data Platforms · System Modernization · Agile Delivery
         </p>
+        <p class="hero-summary">
+          I manage data and system modernization projects from idea to delivery,
+          working across technical teams, business owners and external partners.
+          Certified Scrum Master (CSM) and Certified Scrum Product Owner (CSPO).
+        </p>
+        <p class="hero-availability">
+          📍 Vancouver Island, BC · Pacific Time · Open to remote roles across
+          North America
+        </p>
+        <div class="hero-actions">
+          <a href="#highlights" class="btn btn-primary">See my work</a>
+          <a href="assets/Caitlin-Malloch-Resume.pdf" class="btn btn-outline" download>Download resume</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
+          <a
+            href="https://www.linkedin.com/in/caitlin-malloch/"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-outline"
+            >LinkedIn</a
+          >
+        </div>
       </div>
     </section>
 
@@ -70,193 +91,314 @@
     <section class="more-about animate__animated animate__fadeInUp">
       <h2>Background</h2>
       <p>
-        I hold dual degrees in Commerce and Education. With early career experience in both the financial and education sectors, I discovered a deep passion for technology and data, which inspired me to pivot into the public service. Over the past several years, I’ve developed a strong foundation in business analysis, project management, and data analytics—skills I’ve applied to a variety of initiatives that drive digital transformation and improve service delivery in the public sector.
-        </p>
-        <p>
-        Currently, I am a Senior Project Management Analyst within the Office of the Chief Information Officer (OCIO), where I support cross-functional projects that advance digital strategy, data governance, and inclusive service design.
-        </p>
-        
+        I’m a technical project manager with the BC Public Service, in the
+        Ministry of Citizens’ Services and Technology. I manage data and
+        system modernization projects, coordinating architects, developers,
+        QA, service designers, executive sponsors and partner organizations
+        across a distributed, remote team.
+      </p>
+      <p>
+        My path to project delivery runs through finance, education and data.
+        I started in financial services, then spent three years teaching in
+        Japan, where I learned to explain complex ideas clearly to very
+        different audiences. I moved into business intelligence, building
+        executive dashboards in Power BI and analyzing data in Oracle, before
+        stepping into project management.
+      </p>
+      <p>
+        That mix shapes how I work: I set up clear governance, keep risks,
+        decisions and dependencies visible, and turn technical trade-offs into
+        options leaders can act on. I run delivery with Agile practices as both
+        a Certified Scrum Master and Certified Scrum Product Owner, and my SQL
+        and full-stack development experience helps me work closely with
+        engineering teams.
+      </p>
+      <h3>Education</h3>
+      <ul class="education-list">
+        <li><strong>Bachelor of Commerce</strong> · Nipissing University</li>
+        <li><strong>Bachelor of Education</strong> · University of Ottawa</li>
+        <li><strong>Key Capabilities in Data Science (Certificate)</strong> · University of British Columbia</li>
+        <li><strong>Advanced Diploma, Business Administration (Finance)</strong> · Algonquin College</li>
+      </ul>
+    </section>
+
+    <!-- Project highlights section -->
+    <section class="case-study" id="highlights">
+      <p class="section-eyebrow">Recent work</p>
+      <h2>Project highlights</h2>
+      <p class="section-intro">
+        A few of the data, platform and delivery projects I’ve managed and
+        supported recently.
+      </p>
+
+      <div class="case-grid">
+        <div class="case-card">
+          <h3>Legacy records system modernization</h3>
+          <p class="case-meta">Project Manager · 2024 to present</p>
+          <p>
+            Project manager for an end-to-end modernization project that spans
+            three workstreams: a 2026 proof of concept converting a long-standing
+            government records database to UTF-8, a service design team
+            reshaping the client experience, and change management for staff
+            and connected organizations. I manage the plan, schedule, risks
+            and dependencies across all three, reporting to the project’s
+            director and executive sponsors.
+          </p>
+          <ul class="case-tags">
+            <li>Project management</li>
+            <li>Data platforms</li>
+            <li>Service design</li>
+            <li>Change management</li>
+          </ul>
+        </div>
+        <div class="case-card">
+          <h3>Provincial data standards launch</h3>
+          <p class="case-meta">Scrum Master · 2025 to 2026</p>
+          <p>
+            Scrum Master for the launch of new provincial data standards.
+            Partnering with the senior communications manager, I built and ran
+            the full backlog, managed launch risks and task assignments in
+            Jira, and documented the work in Confluence so everyone had
+            visibility. After launch, I supported follow-up communications for
+            change management.
+          </p>
+          <ul class="case-tags">
+            <li>Scrum</li>
+            <li>Backlog management</li>
+            <li>Jira &amp; Confluence</li>
+            <li>Change management</li>
+          </ul>
+        </div>
+        <div class="case-card">
+          <h3>Provincial statistics releases</h3>
+          <p class="case-meta">Project Manager · 2024 to 2026</p>
+          <p>
+            Project manager in the division’s executive office, providing a
+            strategic lens on a data team’s release of public statistics.
+            Worked alongside the team’s project coordinator, and escalated
+            risks and blockers to executives at tri-weekly divisional meetings
+            to keep the work aligned with strategic priorities.
+          </p>
+          <ul class="case-tags">
+            <li>Strategic oversight</li>
+            <li>Executive escalation</li>
+            <li>Risk management</li>
+            <li>Statistical releases</li>
+          </ul>
+        </div>
+        <div class="case-card">
+          <h3>Business intelligence and reporting</h3>
+          <p class="case-meta">BI Specialist · 2023 to 2024</p>
+          <p>
+            Built executive reporting and dashboards in Power BI, designed to
+            work on desktop and mobile, so senior leaders could check key
+            numbers anywhere. Led the team’s Scrum events and tracked work in
+            Jira and Confluence, turning business users’ questions into clear,
+            useful reports.
+          </p>
+          <ul class="case-tags">
+            <li>Power BI</li>
+            <li>Executive reporting</li>
+            <li>Mobile dashboards</li>
+            <li>Scrum</li>
+            <li>Jira &amp; Confluence</li>
+          </ul>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Certifications section -->
+    <section class="certs" id="certifications">
+      <h2>Certifications</h2>
+      <div class="badge-grid">
+        <div class="badge-card">
+          <img src="assets/images/badge-csm.png" alt="Scrum Alliance Certified ScrumMaster (CSM) badge" class="badge-img" loading="lazy" />
+          <h3>Certified ScrumMaster</h3>
+          <p class="case-meta">Scrum Alliance · Issued Mar 2025</p>
+          <p class="cred-id">Credential ID 2056592</p>
+        </div>
+        <div class="badge-card">
+          <img src="assets/images/badge-cspo.png" alt="Scrum Alliance Certified Scrum Product Owner (CSPO) badge" class="badge-img" loading="lazy" />
+          <h3>Certified Scrum Product Owner</h3>
+          <p class="case-meta">Scrum Alliance · Issued Dec 2023</p>
+          <p class="cred-id">Credential ID 001599650</p>
+        </div>
+      </div>
+      <a href="https://www.scrumalliance.org/members/1599650#about" target="_blank" rel="noopener" class="verify-link scrum-profile">View my Scrum Alliance profile ↗</a>
+      <ul class="case-tags cert-tags">
+        <li><a href="https://www.coursera.org/account/accomplishments/specialization/certificate/6JQTZJBX2KE9" target="_blank" rel="noopener">Google Project Management Certificate ↗</a></li>
+        <li><a href="https://www.coursera.org/account/accomplishments/specialization/certificate/FMWV6GMPQC4R" target="_blank" rel="noopener">Google Data Analytics Certificate ↗</a></li>
+        <li><a href="https://www.codecademy.com/profiles/caitlinmalloch/certificates/ffd0f42cce1a44e9a0108b365047a0a6" target="_blank" rel="noopener">Codecademy Full-Stack Engineer ↗</a></li>
+        <li><a href="https://extendedlearning.ubc.ca/programs/key-capabilities-data-science" target="_blank" rel="noopener">UBC Key Capabilities in Data Science ↗</a></li>
+      </ul>
     </section>
 
     <!-- Skills section -->
     <section class="skills" id="skills">
-      <h2 class="skill-header">My Top Skills</h2>
+      <h2 class="skill-header">What I Bring</h2>
 
-      <div class="skills-wrapper">
-        <div class="first-set animate__animated animate__pulse">
-          <img
-            src="assets/icons/icons8-html-5.svg"
-            alt="Html 5 icon by Icons8"
-            loading="lazy"
-            class="icon icon-card"
-          />
-          <img
-            src="assets/icons/icons8-css3.svg"
-            alt="CSS3 icon by Icons8"
-            loading="lazy"
-            class="icon icon-card"
-          />
-          <img
-            src="assets/icons/icons8-javascript.svg"
-            alt=""
-            loading="lazy"
-            class="icon icon-card"
-          />
+      <div class="skill-groups">
+        <div class="skill-group">
+          <h3>Delivery &amp; leadership</h3>
+          <ul class="skill-tags">
+            <li>Agile &amp; Scrum (CSM)</li>
+            <li>Product ownership (CSPO)</li>
+            <li>Stakeholder &amp; partner management</li>
+            <li>Risk &amp; dependency management</li>
+            <li>Business analysis</li>
+          </ul>
         </div>
-
-        <div class="second-set animate__animated animate__pulse">
-          <img
-            src="assets/icons/icons8-nodejs.svg"
-            alt="Nodejs icon by Icons8"
-            loading="lazy"
-            class="icon icon-card"
-          />
-          <img
-            src="assets/icons/icons8-react-native.svg"
-            alt="React Native icon by Icons8"
-            loading="lazy"
-            class="icon icon-card"
-          />
-          <img
-            src="assets/icons/icons8-git.svg"
-            alt=""
-            loading="lazy"
-            class="icon icon-card"
-          />
+        <div class="skill-group">
+          <h3>Data &amp; platforms</h3>
+          <ul class="skill-tags">
+            <li>Data governance &amp; standards</li>
+            <li>Database modernization</li>
+            <li>System integrations</li>
+            <li>Business intelligence</li>
+            <li>Data analytics</li>
+          </ul>
         </div>
       </div>
+
+      <div class="skill-group tools-group">
+        <h3>Tools I use</h3>
+        <ul class="skill-tags">
+          <li>Jira</li>
+          <li>Confluence</li>
+          <li>MS Project</li>
+          <li>Microsoft 365 (Teams, Outlook, SharePoint, Excel)</li>
+          <li>Power BI</li>
+          <li>Oracle SQL Developer</li>
+          <li>Miro</li>
+          <li>Mural</li>
+          <li>Figma</li>
+          <li>VS Code</li>
+        </ul>
+      </div>
+
+      <h3 class="skill-subheader">Hands-on technical skills</h3>
+      <ul class="tech-icons">
+        <li class="icon-card">
+          <img src="assets/icons/icons8-html-5.svg" alt="" class="icon" />
+          <span>HTML</span>
+        </li>
+        <li class="icon-card">
+          <img src="assets/icons/icons8-css3.svg" alt="" class="icon" />
+          <span>CSS</span>
+        </li>
+        <li class="icon-card">
+          <img src="assets/icons/icons8-javascript.svg" alt="" class="icon" />
+          <span>JavaScript</span>
+        </li>
+        <li class="icon-card">
+          <img src="assets/icons/icons8-react-native.svg" alt="" class="icon" />
+          <span>React</span>
+        </li>
+        <li class="icon-card">
+          <img src="assets/icons/icons8-nodejs.svg" alt="" class="icon" />
+          <span>Node.js</span>
+        </li>
+        <li class="icon-card">
+          <img src="assets/icons/icons8-git.svg" alt="" class="icon" />
+          <span>Git</span>
+        </li>
+      </ul>
     </section>
 
     <!-- Projects section -->
     <section class="projects" id="projects">
-      <h2 class="projects-title">Some of my Recent Projects</h2>
+      <h2 class="projects-title">Technical Work</h2>
+      <p class="section-intro">
+        I build software, too. Knowing how the pieces fit together helps me
+        plan realistically and talk with engineers in their own language.
+      </p>
       <div class="projects-container">
         <div class="project-container project-card">
           <img
-            src="./assets/images/dewdropssite.jpg"
-            alt="dewdrops-responsive-site"
-            loading="lazy"
-            class="project-pic"
-          />
-          <h3 class="project-title">Dewdrops Responsive Site</h3>
-          <p class="project-details">
-            This responsive site was built for a fictional company I created
-            that sells organic skincare products. It features several products
-            sold by the company.
-          </p>
-          <a
-            href="https://caitlinmalloch.github.io/Company-Homepage_dewdrops/"
-            target="_blank"
-            class="project-link"
-            >Check it Out</a
-          >
-        </div>
-        <div class="project-container project-card">
-          <img
-            src="./assets/images/ikebanasite.jpg"
-            alt="ikebana-site"
-            loading="lazy"
-            class="project-pic"
-          />
-          <h3 class="project-title">Ikebana Club Website</h3>
-          <p class="project-details">
-            This is another responsive website made for a fictional flower
-            arranging club that I created for this project. It includes a
-            contact form.
-          </p>
-          <a
-            href="https://caitlinmalloch.github.io/Challenge-Project-Responsive-Club-Website_Ikebana/"
-            target="_blank"
-            class="project-link"
-            >Check it Out</a
-          >
-        </div>
-        <div class="project-container project-card">
-          <img
-            src="./assets/images/piggame-ui-preview.png"
-            alt="tarot-site"
-            loading="lazy"
-            class="project-pic"
-          />
-          <h3 class="project-title">Pig Game</h3>
-          <p class="project-details">
-            A 2-player dice game built with JavaScript, users can roll the dice,
-            hold a score and continue until a winner reaches a score of 100.
-            Hosted using Netlify.
-          </p>
-          <a
-            href="https://pig-game-caitlin-malloch.netlify.app/"
-            target="_blank"
-            class="project-link"
-            >Check it Out</a
-          >
-        </div>
-        <div class="project-container project-card">
-          <img
-            src="./assets/images/guessmynumber-ui-preview.png"
-            alt="dewdrops-responsive-site"
-            loading="lazy"
-            class="project-pic"
-          />
-          <h3 class="project-title">Guess My Number</h3>
-          <p class="project-details">
-            A single player game where the user guesses the random generated
-            number between 1 and 20, with a final score and highscore challenge.
-            Built with JavaScript.
-          </p>
-          <a
-            href="https://guess-my-number-game21.netlify.app/"
-            target="_blank"
-            class="project-link"
-            >Check it Out</a
-          >
-        </div>
-        <div class="project-container project-card">
-          <img
-            src="./assets/images/BANKIST-ui-preview.png"
-            alt="dewdrops-responsive-site"
-            loading="lazy"
-            class="project-pic"
-          />
-          <h3 class="project-title">Bankist</h3>
-          <p class="project-details">
-            Using Javascript, this online banking application allows users to
-            enter credentials, view transactions, transfer funds, request loans
-            and close the account.
-          </p>
-          <a
-            href="https://bankist-caitlin-malloch.netlify.app/"
-            target="_blank"
-            class="project-link"
-            >Check it Out</a
-          >
-        </div>
-        <div class="project-container project-card">
-          <img
             src="./assets/images/til-ui-preview1.png"
-            alt="dewdrops-responsive-site"
+            alt="Today I Learned app showing a list of facts with category tags and vote buttons"
             loading="lazy"
             class="project-pic"
           />
           <h3 class="project-title">Today I Learned</h3>
+          <p class="project-tech">React · Supabase · Netlify</p>
           <p class="project-details">
-            Full-stack web application built with React and Supabase. The
-            application allows users to add category facts and vote on
-            interesting or disputed facts.
+            A full-stack web app where users share facts by category and vote
+            on whether each one is interesting or disputed. Data is stored in a
+            Supabase (PostgreSQL) back end.
           </p>
-          <a
-            href="https://today-i-learned-caitlin-malloch.netlify.app/"
-            target="_blank"
-            class="project-link"
-            >Check it Out</a
-          >
+          <div class="project-links">
+            <a href="https://today-i-learned-caitlin-malloch.netlify.app/" target="_blank" rel="noopener" class="project-link">Live site</a>
+            <a href="https://github.com/caitlinmalloch/Today-I-Learned" target="_blank" rel="noopener" class="project-link">Code</a>
+          </div>
+        </div>
+        <div class="project-container project-card">
+          <img
+            src="./assets/images/mapty-ui-preview.jpg"
+            alt="Mapty app showing logged running and cycling workouts pinned on a map of Vancouver"
+            loading="lazy"
+            class="project-pic"
+          />
+          <h3 class="project-title">Mapty</h3>
+          <p class="project-tech">JavaScript · Leaflet · Geolocation API</p>
+          <p class="project-details">
+            A workout tracker that uses geolocation to show a map. Users click
+            the map to log runs and rides, and their workouts are saved in the
+            browser between visits.
+          </p>
+          <div class="project-links">
+            <a href="https://mapty-caitlin-malloch.netlify.app" target="_blank" rel="noopener" class="project-link">Live site</a>
+            <a href="https://github.com/caitlinmalloch/mapty" target="_blank" rel="noopener" class="project-link">Code</a>
+          </div>
+        </div>
+        <div class="project-container project-card">
+          <img
+            src="./assets/images/BANKIST-ui-preview.png"
+            alt="Bankist app showing account balance, transaction list, and transfer and loan forms"
+            loading="lazy"
+            class="project-pic"
+          />
+          <h3 class="project-title">Bankist</h3>
+          <p class="project-tech">JavaScript · HTML · CSS</p>
+          <p class="project-details">
+            An online banking app where users log in, view transactions,
+            transfer funds, request loans and close their account.
+          </p>
+          <div class="project-links">
+            <a href="https://bankist-caitlin-malloch.netlify.app/" target="_blank" rel="noopener" class="project-link">Live site</a>
+            <a href="https://github.com/caitlinmalloch/bankist" target="_blank" rel="noopener" class="project-link">Code</a>
+          </div>
         </div>
       </div>
+
+      <h3 class="earlier-title">Earlier projects</h3>
+      <ul class="earlier-projects">
+        <li>
+          <a href="https://pig-game-caitlin-malloch.netlify.app/" target="_blank" rel="noopener">Pig Game</a>
+          <span>Two-player dice game in JavaScript</span>
+        </li>
+        <li>
+          <a href="https://guess-my-number-game21.netlify.app/" target="_blank" rel="noopener">Guess My Number</a>
+          <span>Number-guessing game with high scores</span>
+        </li>
+        <li>
+          <a href="https://caitlinmalloch.github.io/Company-Homepage_dewdrops/" target="_blank" rel="noopener">Dewdrops</a>
+          <span>Responsive site for a fictional skincare brand</span>
+        </li>
+        <li>
+          <a href="https://caitlinmalloch.github.io/Challenge-Project-Responsive-Club-Website_Ikebana/" target="_blank" rel="noopener">Ikebana Club</a>
+          <span>Responsive club site with a contact form</span>
+        </li>
+      </ul>
     </section>
 
     <!-- Contact section -->
     <section class="contact" id="contact">
       <h2>Get In Touch With Me</h2>
+      <p class="section-intro">
+        Hiring for a remote project or delivery role? I’d love to hear from you.
+      </p>
       <div class="contact-form-container">
         <div class="contact-form">
           <form action="https://formspree.io/f/mqkjygeq" method="POST">
@@ -296,7 +438,7 @@
             </div>
             <input
               type="submit"
-              value="Submit"
+              value="Send message"
               id="submit-btn"
               class="submit-btn"
             />
@@ -306,39 +448,24 @@
     </section>
 
     <!-- Social accounts - Fixed to the right -->
-    <div class="socials">    
-      <a href="https://www.linkedin.com/in/caitlin-malloch/" target="_blank"
-        ><img
-          src="assets/icons/icons8-linkedin-circled.gif"
-          alt="Linkedin Circled icon by Icon8"
-          loading="lazy"
-          class="socicon"
-      /></a>
-      <a href="https://github.com/caitlinmalloch" target="_blank"
-        ><img
-          src="assets/icons/icons8-github.gif"
-          alt="GitHub icon by Icons8"
-          loading="lazy"
-          class="socicon"
-      /></a>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/caitlin-malloch/" target="_blank" rel="noopener" aria-label="LinkedIn profile" class="social-link">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+      </a>
+      <a href="https://github.com/caitlinmalloch" target="_blank" rel="noopener" aria-label="GitHub profile" class="social-link">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .3"/></svg>
+      </a>
     </div>
 
     <!-- Scroll to top -->
-    <i class="scroll-up" id="scroll-up"
-      ><img
-        src="assets/icons/icons8-upward-arrow.gif"
-        class="socicon up-arrow"
-        alt="Upward Arrow icon by Icons8"
-    /></i>
+    <button class="scroll-up" id="scroll-up" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
 
     <!-- Footer section -->
     <footer>
-      <p class="copy">&copy; Copyright 2025</p>
-      <p class="copy">
-        Built with &#x2661; by
-        Caitlin Malloch</a
-        >
-      </p>
+      <p class="copy">&copy; <span id="year">2026</span> Caitlin Malloch</p>
+      <p class="copy">Built with &#x2661; in HTML, CSS and JavaScript</p>
     </footer>
 
     <!-- Website scripts -->
